@@ -1,0 +1,3 @@
+# Maven Wrapper betiklerinin satır sonları: mvnw Linux / Mac'te, mvnw.cmd Windows'ta çalışır.
+mvnw text eol=lf
+*.cmd text eol=crlf

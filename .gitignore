@@ -1,0 +1,15 @@
+# Maven çıktısı
+target/
+
+# IDE dosyaları
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Office geçici dosyaları ve işletim sistemi dosyaları
+~$*
+Thumbs.db
+.DS_Store
